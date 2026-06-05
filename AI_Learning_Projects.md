@@ -203,4 +203,4 @@ Customer request processing:
 * Start simple and iterate
 * Use Copilot/LLMs for acceleration, not dependency
 * Focus on understanding system design
-* Each project should be independently deployable and documented in GitLab
+* Each project should be independently deployable and documented in GitLab.
